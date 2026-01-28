@@ -1,0 +1,8 @@
+Wed Jan 28 14:46:57 2026
+ | google.com -> 142.250.195.14
+Wed Jan 28 14:47:14 2026
+ | yahoo.com -> 98.137.11.163
+Wed Jan 28 14:47:24 2026
+ | gemini.com -> Domain not found
+Wed Jan 28 14:47:49 2026
+ | openai.com -> 104.18.12.123
